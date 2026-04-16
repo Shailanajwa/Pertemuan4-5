@@ -76,7 +76,7 @@ class MyApp extends StatelessWidget {
             ),
             
             SizedBox(height: 20),
-            Text("Game Struick ",
+            Text("Game Struick's ",
               style: TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.bold
